@@ -117,6 +117,8 @@ namespace Watermelon
             AudioController.PlaySound(AudioController.AudioClips.failSound);
 
             levelSave.ReplayingLevelAgain = true;
+
+            ScoreManagerGINVO.Instance.SubmitPlayerScore(LevelController.DisplayLevelNumber);
         }
 
         public static void WinGame()
