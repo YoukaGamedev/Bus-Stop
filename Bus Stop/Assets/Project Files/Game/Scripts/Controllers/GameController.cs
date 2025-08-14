@@ -15,7 +15,7 @@ namespace Watermelon
         [SerializeField] UIController uiController;
         [SerializeField] MusicSource musicSource;
 
-        [SerializeField] private ScoreManagerGINVO _scoreManagerGINVO;
+        [SerializeField] private ScoreManagerGINVO scoreManager;
 
         private ParticlesController particlesController;
         private LevelController levelController;
@@ -120,7 +120,7 @@ namespace Watermelon
 
             levelSave.ReplayingLevelAgain = true;
 
-            ScoreManagerGINVO.Instance.SubmitPlayerScore(LevelController.DisplayLevelNumber);
+            gameController.scoreManager.SubmitPlayerScore(LevelController.DisplayLevelNumber);
         }
 
         public static void WinGame()
