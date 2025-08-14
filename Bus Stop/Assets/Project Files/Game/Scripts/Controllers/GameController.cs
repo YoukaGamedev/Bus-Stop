@@ -15,6 +15,8 @@ namespace Watermelon
         [SerializeField] UIController uiController;
         [SerializeField] MusicSource musicSource;
 
+        [SerializeField] private ScoreManagerGINVO _scoreManagerGINVO;
+
         private ParticlesController particlesController;
         private LevelController levelController;
         private TutorialController tutorialController;
